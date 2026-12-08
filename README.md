@@ -72,4 +72,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0412-fizz-buzz) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->

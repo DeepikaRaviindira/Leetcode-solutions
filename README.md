@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 ## Interactive
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0069-sqrtx) |
 | [0412-fizz-buzz](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/DeepikaRaviindira/Leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
